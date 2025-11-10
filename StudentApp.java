@@ -95,7 +95,7 @@ class Student{
     {
         attendanceStatus = false;
     }
-
+// previous fields and methods
     public void printInfo()
     {
         System.out.println("Name: " + name);
@@ -112,5 +112,6 @@ class Student{
 
 
 }
+
 
 

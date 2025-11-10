@@ -52,7 +52,7 @@ class Student{
         credits = 0;
         attendanceStatus = false;
     }
-
+     // constructors
     public Student(String name, String studentNumber)
     {
         this.name = name;
@@ -112,4 +112,5 @@ class Student{
 
 
 }
+
 

@@ -1,6 +1,7 @@
 public class StudentApp{
 
     public static void main(String[] args){
+        // basic main method with no functionality yet
        
         // Constructor -> same name as class
         // got no return type
@@ -111,3 +112,4 @@ class Student{
 
 
 }
+

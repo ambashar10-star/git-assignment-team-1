@@ -15,7 +15,7 @@ public class StudentApp{
 
         // student1.printInfo();
         // student2.printInfo();
-        student1.setName("iron man");
+        student1.setName("Bashar");
 
         System.out.println("student name is: " + student1.getName());
     }
@@ -108,5 +108,6 @@ class Student{
             System.out.println("Student is absent");
         }
     }
+
 
 }
